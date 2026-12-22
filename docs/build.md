@@ -6,7 +6,16 @@ Choose the asset ending in `-windows-x64.zip` on the [release page](https://gith
 
 ```powershell
 $file = 'codex-review-team-v0.3.0-beta.1-windows-x64.zip'
-$sum = (Get-FileHash -Algorithm SHA256 -LiteralPath $file).Hash.ToLowerInvariant()
+$folder = (Get-Location).ProviderPath
+$hash = [Security.Cryptography.SHA256]::Create()
+$stream = [IO.File]::OpenRead((Join-Path $folder $file))
+try {
+    $sum = [BitConverter]::ToString($hash.ComputeHash($stream)).Replace('-', '').ToLowerInvariant()
+}
+finally {
+    $stream.Dispose()
+    $hash.Dispose()
+}
 if ((Get-Content -LiteralPath '.\SHA256SUMS.txt') -cnotcontains "$sum  $file") {
     throw 'Checksum mismatch. Stop and check the download.'
 }
