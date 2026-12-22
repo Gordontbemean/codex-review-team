@@ -1,0 +1,59 @@
+name: Windows offline checks
+on:
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    if: github.event.repository.private == false
+    runs-on: windows-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.12", "3.13", "3.14"]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Offline example
+        run: python -B -I -S review_team/__main__.py demo
+      - name: Model selection examples (no account)
+        run: python -B -I -S review_team/__main__.py smart demo
+      - name: Offline tour
+        run: python -B -I -S -X utf8 review_team/__main__.py smart tour --lang zh --json
+      - name: Check launcher without opening a window
+        run: .\Start-Smart.cmd --check
+      - name: Unit and integration tests
+        run: python -B -I -S -X utf8 -m unittest discover -s tests -v
+      - name: Windows PowerShell installer
+        shell: powershell
+        run: .\tools\test-install.ps1 -PythonExe (Get-Command python.exe).Source
+      - name: PowerShell installer
+        shell: pwsh
+        run: .\tools\test-install.ps1 -PythonExe (Get-Command python.exe).Source
+      - name: Validate archive
+        run: python -B -I -S tools/build.py --out "$env:RUNNER_TEMP\review-team.zip"
+      - name: Verify the pinned Windows distribution and both hidden interfaces
+        if: matrix.python == '3.14'
+        run: |
+          $runtime = Join-Path $env:RUNNER_TEMP 'runtime.zip'
+          $bundle = Join-Path $env:RUNNER_TEMP 'windows.zip'
+          $extract = Join-Path $env:RUNNER_TEMP 'crt'
+          Invoke-WebRequest -Uri 'https://www.python.org/ftp/python/3.14.11/python-3.14.11-amd64.zip' -OutFile $runtime
+          python -B -I -S tools/windows_bundle.py --runtime $runtime --out $bundle
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          Expand-Archive -LiteralPath $bundle -DestinationPath $extract
+          $app = (Get-ChildItem -LiteralPath $extract -Directory).FullName
+          & "$app\support\python\python.exe" -B -I -S "$app\support\app\tools\setup_windows.py" check
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          & "$app\Demo.cmd" --check
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          & "$app\Start.cmd" --check

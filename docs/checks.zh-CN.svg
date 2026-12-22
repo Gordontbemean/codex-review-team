@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="544" viewBox="0 0 1040 544">
+<title>Codex Review Team | Offline demo</title>
+<rect x="0" y="0" width="1040" height="544" fill="#F2F6FC"/>
+<rect x="0" y="0" width="246" height="544" fill="#122845"/>
+<rect x="25" y="28" width="8" height="25" fill="#69DDC7"/>
+<rect x="38" y="35" width="8" height="18" fill="#BDD6FF"/>
+<rect x="51" y="21" width="8" height="32" fill="#69DDC7"/>
+<text x="72" y="45" fill="#FFFFFF" font-size="18" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="700">REVIEW TEAM</text>
+<text x="25" y="100" fill="#69DDC7" font-size="14" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="700">离线演示</text>
+<text x="25" y="154" fill="#C6D4E6" font-size="16" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="700">01</text>
+<text x="63" y="154" fill="#C6D4E6" font-size="17" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="400">选择模型</text>
+<text x="25" y="210" fill="#C6D4E6" font-size="16" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="700">02</text>
+<text x="63" y="210" fill="#C6D4E6" font-size="17" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="400">节省额度</text>
+<text x="25" y="266" fill="#C6D4E6" font-size="16" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="700">03</text>
+<text x="63" y="266" fill="#C6D4E6" font-size="17" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="400">保留质量要求</text>
+<rect x="0" y="294" width="246" height="47" fill="#23405F"/>
+<rect x="0" y="294" width="5" height="47" fill="#69DDC7"/>
+<text x="25" y="322" fill="#69DDC7" font-size="16" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="700">04</text>
+<text x="63" y="322" fill="white" font-size="17" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="700">核对论断</text>
+<text x="25" y="460" fill="white" font-size="17" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="700">模拟数据</text>
+<text x="25" y="489" fill="#C6D4E6" font-size="15" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="400">无需登录，全程离线。</text>
+<text x="25" y="515" fill="#C6D4E6" font-size="15" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="400">不生成审核回执。</text>
+<text x="282" y="45" fill="#234BAB" font-size="15" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="700">4   /   4</text>
+<text x="282" y="94" fill="#132740" font-size="32" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="700">改稿改变了论断</text>
+<rect x="282" y="126" width="722" height="144" fill="white"/>
+<text x="304" y="155" fill="#4D6481" font-size="14" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="700">原文</text>
+<text x="304" y="185" fill="#00665C" font-size="19" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="600">The predicted output was 20.0 mV.</text>
+<text x="304" y="218" fill="#4D6481" font-size="14" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="700">拟议修改</text>
+<text x="304" y="248" fill="#9B361D" font-size="19" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="600">The measured output was 20.0 mV.</text>
+<rect x="813" y="221" width="158" height="32" fill="#FFE8DC"/>
+<text x="825" y="241" fill="#963718" font-size="14" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="700">BLOCKED</text>
+<text x="282" y="309" fill="#132740" font-size="17" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="400">10.0 mV × 2 得到 20.0 mV。数字正确，但没有做过实测。</text>
+<text x="282" y="344" fill="#4D6481" font-size="14" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="700">独立审核</text>
+<rect x="282" y="358" width="352" height="69" fill="white"/>
+<text x="301" y="396" fill="#132740" font-size="19" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="700">Claude</text>
+<rect x="476" y="375" width="133" height="32" fill="#FFF1D9"/>
+<text x="488" y="395" fill="#815116" font-size="14" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="700">PENDING</text>
+<rect x="652" y="358" width="352" height="69" fill="white"/>
+<text x="671" y="396" fill="#132740" font-size="19" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="700">Gemini</text>
+<rect x="846" y="375" width="133" height="32" fill="#FFF1D9"/>
+<text x="858" y="395" fill="#815116" font-size="14" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="700">PENDING</text>
+<text x="282" y="478" fill="#132740" font-size="20" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="700">仅为草稿，仍需两家独立审核。</text>
+<text x="282" y="514" fill="#4D6481" font-size="15" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="400">本测试版的 Claude 和 Gemini 真实双审联调待补。</text>
+</svg>

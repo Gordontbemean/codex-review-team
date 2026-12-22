@@ -1,0 +1,26 @@
+{
+  "countercheck": {
+    "risk": "A model prediction might be presented as a physical measurement.",
+    "test": "Check the claim against the source type and the bench disclaimer.",
+    "observed": "The output is labelled as predicted and the missing test is explicit.",
+    "file": "report.txt",
+    "quote": "The device was not tested on a bench."
+  },
+  "facts": [
+    {
+      "id": "output",
+      "r": "R1",
+      "file": "report.txt",
+      "quote": "The predicted output was 20.0 mV.",
+      "value": "20.0",
+      "unit": "mV",
+      "tol": "0.05"
+    }
+  ],
+  "edits": [
+    {
+      "file": "report.txt",
+      "before_file": "before.txt"
+    }
+  ]
+}

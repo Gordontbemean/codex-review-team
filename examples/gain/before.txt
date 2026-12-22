@@ -1,0 +1,2 @@
+The model predicted an output of 20.0 mV.
+The device was not tested on a bench.

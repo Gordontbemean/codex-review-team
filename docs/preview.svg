@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="544" viewBox="0 0 1040 544">
+<title>Codex Review Team | Offline demo</title>
+<rect x="0" y="0" width="1040" height="544" fill="#F2F6FC"/>
+<rect x="0" y="0" width="246" height="544" fill="#122845"/>
+<rect x="25" y="28" width="8" height="25" fill="#69DDC7"/>
+<rect x="38" y="35" width="8" height="18" fill="#BDD6FF"/>
+<rect x="51" y="21" width="8" height="32" fill="#69DDC7"/>
+<text x="72" y="45" fill="#FFFFFF" font-size="18" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="700">REVIEW TEAM</text>
+<text x="25" y="100" fill="#69DDC7" font-size="14" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="700">OFFLINE DEMO</text>
+<text x="25" y="154" fill="#C6D4E6" font-size="16" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="700">01</text>
+<text x="63" y="154" fill="#C6D4E6" font-size="17" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="400">Route a task</text>
+<text x="25" y="210" fill="#C6D4E6" font-size="16" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="700">02</text>
+<text x="63" y="210" fill="#C6D4E6" font-size="17" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="400">Save allowance</text>
+<rect x="0" y="238" width="246" height="47" fill="#23405F"/>
+<rect x="0" y="238" width="5" height="47" fill="#69DDC7"/>
+<text x="25" y="266" fill="#69DDC7" font-size="16" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="700">03</text>
+<text x="63" y="266" fill="white" font-size="17" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="700">Review a report</text>
+<text x="25" y="322" fill="#C6D4E6" font-size="16" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="700">04</text>
+<text x="63" y="322" fill="#C6D4E6" font-size="17" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="400">Check the claim</text>
+<text x="25" y="460" fill="white" font-size="17" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="700">Synthetic data</text>
+<text x="25" y="489" fill="#C6D4E6" font-size="15" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="400">No sign-in or network.</text>
+<text x="25" y="515" fill="#C6D4E6" font-size="15" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="400">No reviews issued.</text>
+<text x="282" y="45" fill="#234BAB" font-size="15" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="700">3   /   4</text>
+<text x="282" y="94" fill="#132740" font-size="32" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="700">A higher bar for final work</text>
+<rect x="282" y="128" width="722" height="100" fill="white"/>
+<text x="304" y="157" fill="#4D6481" font-size="14" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="700">TASK</text>
+<text x="304" y="194" fill="#132740" font-size="21" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="600">Review the final lab report on the amplifier.</text>
+<text x="282" y="270" fill="#4D6481" font-size="16" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="600">Plus    /    Weekly allowance</text>
+<text x="899" y="270" fill="#00665C" font-size="16" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="700">18% left</text>
+<rect x="282" y="290" width="722" height="9" fill="#D9E3EF"/>
+<rect x="282" y="290" width="130" height="9" fill="#D98527"/>
+<rect x="282" y="324" width="722" height="114" fill="#E0F4EF"/>
+<text x="304" y="353" fill="#00665C" font-size="14" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="700">LOCAL PREVIEW</text>
+<text x="304" y="401" fill="#00665C" font-size="27" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="700">GPT-6.3 Astra</text>
+<rect x="688" y="374" width="126" height="32" fill="white"/>
+<text x="700" y="394" fill="#00665C" font-size="14" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="700">MAX</text>
+<rect x="827" y="374" width="148" height="32" fill="white"/>
+<text x="839" y="394" fill="#00665C" font-size="14" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="700">Standard</text>
+<text x="282" y="483" fill="#132740" font-size="17" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="600">Even with 18% left, the launcher picks Max for this final review.</text>
+<text x="282" y="514" fill="#4D6481" font-size="15" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-weight="400">Standard speed. Nothing has been sent.</text>
+</svg>

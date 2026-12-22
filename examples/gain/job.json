@@ -1,0 +1,18 @@
+{
+  "brief": "brief.txt",
+  "purpose": "Check the calculation independently and distinguish a prediction from a measurement.",
+  "share": "synthetic",
+  "makers": [
+    "gpt"
+  ],
+  "files": [
+    "measurements.json",
+    "report.txt"
+  ],
+  "artifacts": [
+    {
+      "source": "report.txt",
+      "target": "report.txt"
+    }
+  ]
+}

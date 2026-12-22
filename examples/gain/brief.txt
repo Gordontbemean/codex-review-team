@@ -1,0 +1,2 @@
+R1 Calculate the output in mV from the supplied input and gain.
+R2 State whether this value was measured or simulated.
